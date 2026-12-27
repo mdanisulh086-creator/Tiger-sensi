@@ -1,0 +1,191 @@
+{
+  "brands": [
+    {
+      "brand": "HMD",
+      "models": [
+        {"model": "HMD Aura", "ram": ["4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "HMD Aura 2", "ram": ["4GB"], "storage": ["256GB"]},
+        {"model": "HMD Pulse", "ram": ["4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "HMD Pulse+", "ram": ["4GB"], "storage": ["128GB"]},
+        {"model": "HMD Pulse Pro", "ram": ["6GB"], "storage": ["128GB", "256GB"]},
+        {"model": "HMD Vibe", "ram": ["4GB"], "storage": ["128GB"]},
+        {"model": "HMD Skyline", "ram": ["8GB", "12GB"], "storage": ["128GB", "256GB"]},
+        {"model": "HMD Crest", "ram": ["6GB"], "storage": ["128GB"]},
+        {"model": "HMD Crest Max", "ram": ["8GB"], "storage": ["256GB"]},
+        {"model": "HMD Fusion", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "HMD Arc", "ram": ["4GB"], "storage": ["64GB"]},
+        {"model": "HMD Key", "ram": ["2GB"], "storage": ["32GB"]},
+        {"model": "HMD XR21", "ram": ["6GB"], "storage": ["128GB"]}
+      ]
+    },
+    {
+      "brand": "itel",
+      "models": [
+        {"model": "A48", "ram": ["2GB"], "storage": ["32GB"]},
+        {"model": "A49", "ram": ["2GB"], "storage": ["32GB"]},
+        {"model": "A60", "ram": ["2GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "A70", "ram": ["3GB", "4GB"], "storage": ["128GB", "256GB"]},
+        {"model": "A80", "ram": ["4GB"], "storage": ["128GB"]},
+        {"model": "P40", "ram": ["2GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "P55", "ram": ["4GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "S23", "ram": ["4GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "S24", "ram": ["4GB", "8GB"], "storage": ["128GB", "256GB"]}
+      ]
+    },
+    {
+      "brand": "Tecno",
+      "models": [
+        {"model": "Pop 7", "ram": ["2GB", "3GB"], "storage": ["64GB"]},
+        {"model": "Pop 8", "ram": ["3GB", "4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Spark 8", "ram": ["2GB", "3GB", "4GB"], "storage": ["64GB"]},
+        {"model": "Spark 9", "ram": ["3GB", "4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Spark 10", "ram": ["4GB", "8GB"], "storage": ["128GB"]},
+        {"model": "Spark 20", "ram": ["4GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Spark 30", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Camon 19", "ram": ["4GB", "6GB"], "storage": ["128GB"]},
+        {"model": "Camon 20", "ram": ["8GB"], "storage": ["256GB"]},
+        {"model": "Camon 30", "ram": ["8GB", "12GB"], "storage": ["256GB"]},
+        {"model": "Pova 3", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Pova 5", "ram": ["8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Pova 6", "ram": ["8GB", "12GB"], "storage": ["256GB"]}
+      ]
+    },
+    {
+      "brand": "Infinix",
+      "models": [
+        {"model": "Smart 6", "ram": ["2GB", "3GB"], "storage": ["32GB", "64GB"]},
+        {"model": "Smart 7", "ram": ["3GB", "4GB"], "storage": ["64GB"]},
+        {"model": "Smart 8", "ram": ["3GB", "4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Hot 10", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Hot 11", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Hot 12", "ram": ["4GB", "6GB"], "storage": ["128GB"]},
+        {"model": "Hot 20", "ram": ["4GB", "6GB", "8GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Hot 30", "ram": ["4GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Hot 40", "ram": ["4GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Hot 50", "ram": ["4GB", "6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Note 12", "ram": ["4GB", "6GB", "8GB"], "storage": ["64GB", "128GB", "256GB"]},
+        {"model": "Note 30", "ram": ["8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Note 40", "ram": ["8GB"], "storage": ["256GB"]},
+        {"model": "Zero 30", "ram": ["8GB", "12GB"], "storage": ["256GB"]}
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "models": [
+        {"model": "Galaxy A03 Core", "ram": ["2GB"], "storage": ["32GB"]},
+        {"model": "Galaxy A03", "ram": ["3GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "Galaxy A04", "ram": ["3GB", "4GB"], "storage": ["32GB", "64GB", "128GB"]},
+        {"model": "Galaxy A05", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Galaxy A10", "ram": ["2GB"], "storage": ["32GB"]},
+        {"model": "Galaxy A12", "ram": ["3GB", "4GB", "6GB"], "storage": ["32GB", "64GB", "128GB"]},
+        {"model": "Galaxy A13", "ram": ["3GB", "4GB", "6GB"], "storage": ["32GB", "64GB", "128GB"]},
+        {"model": "Galaxy A14", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Galaxy A15", "ram": ["4GB", "6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Galaxy A16", "ram": ["4GB", "6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Galaxy A22", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Galaxy A23", "ram": ["4GB", "6GB", "8GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Galaxy A24", "ram": ["6GB", "8GB"], "storage": ["128GB"]},
+        {"model": "Galaxy A25", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Galaxy A32", "ram": ["4GB", "6GB", "8GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Galaxy A34", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Galaxy A35", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Galaxy A52", "ram": ["4GB", "6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Galaxy A54", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Galaxy A55", "ram": ["8GB", "12GB"], "storage": ["128GB", "256GB"]}
+      ]
+    },
+    {
+      "brand": "VIVO",
+      "models": [
+        {"model": "Vivo Y11", "ram": ["3GB"], "storage": ["32GB"]},
+        {"model": "Vivo Y12", "ram": ["3GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "Vivo Y15", "ram": ["4GB"], "storage": ["64GB"]},
+        {"model": "Vivo Y17", "ram": ["4GB"], "storage": ["128GB"]},
+        {"model": "Vivo Y19", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Vivo Y20", "ram": ["3GB", "4GB", "6GB"], "storage": ["64GB"]},
+        {"model": "Vivo Y21", "ram": ["4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Vivo Y22", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Vivo Y27", "ram": ["6GB"], "storage": ["128GB"]},
+        {"model": "Vivo Y28", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Vivo Y33s", "ram": ["8GB"], "storage": ["128GB"]},
+        {"model": "Vivo Y35", "ram": ["8GB"], "storage": ["128GB"]},
+        {"model": "Vivo Y36", "ram": ["8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Vivo Y56", "ram": ["8GB"], "storage": ["128GB"]},
+        {"model": "Vivo V20", "ram": ["8GB"], "storage": ["128GB"]},
+        {"model": "Vivo V21", "ram": ["8GB"], "storage": ["128GB"]},
+        {"model": "Vivo V23", "ram": ["8GB", "12GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Vivo V27", "ram": ["8GB", "12GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Vivo V30", "ram": ["8GB", "12GB"], "storage": ["256GB"]}
+      ]
+    },
+    {
+      "brand": "OPPO",
+      "models": [
+        {"model": "OPPO A16", "ram": ["3GB", "4GB"], "storage": ["32GB", "64GB", "128GB"]},
+        {"model": "OPPO A16k", "ram": ["3GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "OPPO A17", "ram": ["4GB"], "storage": ["64GB"]},
+        {"model": "OPPO A18", "ram": ["4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "OPPO A38", "ram": ["4GB", "6GB"], "storage": ["128GB"]},
+        {"model": "OPPO A53", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "OPPO A54", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "OPPO A57", "ram": ["3GB", "4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "OPPO A58", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "OPPO A78", "ram": ["8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "OPPO A96", "ram": ["8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "OPPO F17", "ram": ["6GB", "8GB"], "storage": ["128GB"]},
+        {"model": "OPPO F17 Pro", "ram": ["8GB"], "storage": ["128GB"]},
+        {"model": "OPPO F19", "ram": ["6GB", "8GB"], "storage": ["128GB"]},
+        {"model": "OPPO F21 Pro", "ram": ["8GB"], "storage": ["128GB"]},
+        {"model": "OPPO Reno7", "ram": ["8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "OPPO Reno8", "ram": ["8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "OPPO Reno10", "ram": ["8GB", "12GB"], "storage": ["256GB"]},
+        {"model": "OPPO Reno11", "ram": ["8GB", "12GB"], "storage": ["256GB"]}
+      ]
+    },
+    {
+      "brand": "Redmi",
+      "models": [
+        {"model": "Redmi 9A", "ram": ["2GB", "3GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "Redmi 9C", "ram": ["2GB", "3GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "Redmi 10", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Redmi 10A", "ram": ["2GB", "3GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "Redmi 10C", "ram": ["3GB", "4GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Redmi 12", "ram": ["4GB", "6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Redmi 12C", "ram": ["3GB", "4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Redmi 13", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Redmi 13C", "ram": ["4GB", "6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Redmi 14C", "ram": ["4GB", "6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Redmi Note 9", "ram": ["3GB", "4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Redmi Note 10", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Redmi Note 10 Pro", "ram": ["6GB", "8GB"], "storage": ["128GB"]},
+        {"model": "Redmi Note 11", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "Redmi Note 12", "ram": ["4GB", "6GB", "8GB"], "storage": ["64GB", "128GB", "256GB"]},
+        {"model": "Redmi Note 13", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "Redmi Note 13 Pro", "ram": ["8GB", "12GB"], "storage": ["256GB", "512GB"]}
+      ]
+    },
+    {
+      "brand": "POCO",
+      "models": [
+        {"model": "POCO C3", "ram": ["3GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "POCO C31", "ram": ["3GB", "4GB"], "storage": ["32GB", "64GB"]},
+        {"model": "POCO C51", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "POCO C55", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "POCO C65", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "POCO M3", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "POCO M4 Pro", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "POCO M5", "ram": ["4GB", "6GB"], "storage": ["64GB", "128GB"]},
+        {"model": "POCO M6 Pro", "ram": ["8GB", "12GB"], "storage": ["256GB", "512GB"]},
+        {"model": "POCO X3", "ram": ["6GB", "8GB"], "storage": ["64GB", "128GB"]},
+        {"model": "POCO X3 Pro", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "POCO X4 Pro", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "POCO X5 Pro", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "POCO X6", "ram": ["8GB", "12GB"], "storage": ["256GB"]},
+        {"model": "POCO X6 Pro", "ram": ["8GB", "12GB"], "storage": ["256GB", "512GB"]},
+        {"model": "POCO F4", "ram": ["6GB", "8GB"], "storage": ["128GB", "256GB"]},
+        {"model": "POCO F5", "ram": ["8GB", "12GB"], "storage": ["256GB"]},
+        {"model": "POCO F6", "ram": ["8GB", "12GB"], "storage": ["256GB", "512GB"]}
+      ]
+    }
+  ]
+}
