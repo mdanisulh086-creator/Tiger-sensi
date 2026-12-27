@@ -10,35 +10,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 17
-
-      - name: Check environment
+      - name: Accept SDK Licenses
         run: |
-          echo "HOME=$HOME"
-          echo "ANDROID_HOME=${ANDROID_HOME:-unset}"
-          echo "ANDROID_SDK_ROOT=${ANDROID_SDK_ROOT:-unset}"
-          which gradle || echo "gradle not found"
-          ls -la "${ANDROID_HOME:-/nonexistent}" 2>/dev/null || true
-
+          SDK_DIR="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          mkdir -p "$SDK_DIR/licenses"
+          printf "8933bad161af4178b1185d1a37fbf41ea5269c55\nd56f5187479451eabf01fb78af6dfcb131a6481e\n24333f8a63b6825ea9c5514f83c2829b004d1fee\n" > "$SDK_DIR/licenses/android-sdk-license"
       - name: Build Debug APK
-        run: |
-          if [ -x ./gradlew ] && [ -f gradle/wrapper/gradle-wrapper.jar ]; then
-            ./gradlew assembleDebug --no-daemon --stacktrace
-          elif command -v gradle >/dev/null 2>&1; then
-            gradle assembleDebug --no-daemon --stacktrace
-          else
-            echo "No gradle executable or wrapper jar available"
-            exit 1
-          fi
-
-      - name: Upload APK
-        if: always()
-        uses: actions/upload-artifact@v4
+        run: gradle assembleDebug --no-daemon --stacktrace --rerun-tasks
+      - uses: actions/upload-artifact@v4
+        if: success()
         with:
           name: TigerSensi-debug-apk
           path: app/build/outputs/apk/debug/*.apk
-          if-no-files-found: ignore
