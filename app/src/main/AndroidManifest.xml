@@ -2,8 +2,12 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
-        android:label="@string/app_name"
-        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+        android:allowBackup="true"
+        android:icon="@drawable/ic_tigersensi_logo"
+        android:roundIcon="@drawable/ic_tigersensi_logo"
+        android:label="TigerSensi"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.NoActionBar">
 
         <activity
             android:name=".MainActivity"
@@ -13,6 +17,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
     </application>
+
 </manifest>
